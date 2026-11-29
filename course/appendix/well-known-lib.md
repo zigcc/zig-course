@@ -25,6 +25,7 @@ showVersion: false
 
 ## 编译器、语言与工具链
 
+- **[zig-analyzer](https://github.com/jinzhongjia/zig-analyzer)**：基于增量查询引擎的 Zig 语言服务器（LSP）实现
 - **[zls](https://github.com/zigtools/zls)**：Zig 的 language server 实现
 - **[zld](https://github.com/kubkon/zld)**：使用 Zig 实现的 LD 替代品
 - **[arocc](https://github.com/Vexu/arocc)**：使用 Zig 编写的 C 编译器
