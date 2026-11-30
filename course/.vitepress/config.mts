@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 
 import themeConfig from "./themeConfig.js";
 import { llmMarkdownPlugin } from "./llmMarkdown.js";
+import { zigLight, zigDark } from "./shikiTheme.js";
 
 const title = "Zig 语言圣经";
 const description = "简单、快速地学习 Zig，ziglang中文教程，zig中文教程";
@@ -61,9 +62,10 @@ export default defineConfig({
         color: "#FFFFFF",
       },
     ],
-    ["meta", { name: "theme-color", content: "#ffffff" }],
+    ["meta", { name: "theme-color", content: "#f7a41d" }],
   ],
   markdown: {
+    theme: { light: zigLight, dark: zigDark },
     image: {
       lazyLoading: true,
     },

@@ -1,12 +1,14 @@
 // .vitepress/theme/index.ts
 import type { Theme } from "vitepress";
 import DefaultTheme from "vitepress/theme";
+import "@fontsource-variable/jetbrains-mono/wght.css";
 
 import giscus from "./giscus.js";
 import version from "./version.js";
 import copyToLLM from "./copyToLLM.js";
 import "./style/print.css";
 import "./style/copyToLLM.css";
+import "./style/custom.css";
 
 import { h } from "vue";
 
