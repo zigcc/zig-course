@@ -160,13 +160,19 @@
 
 :::
 
-## 通过字段获取基指针（基于字段的指针）
+## 通过字段指针获取结构体指针（基指针）
 
-为了获得最佳性能，结构体字段的内存布局顺序由编译器决定。然而，我们仍然可以通过结构体字段的指针来获取其基指针！
+为了获得最佳性能，结构体字段的内存布局顺序由编译器决定。但即便不知道字段的具体偏移量，我们仍然可以通过指向某个字段的指针，反推出它所属父结构体实例的指针（即**基指针 / base pointer**）：
 
 <<<@/code/release/struct.zig#base_ptr
 
-这里使用了内建函数 [`@fieldParentPtr`](https://ziglang.org/documentation/master/#fieldParentPtr)，它会根据给定的字段指针，返回对应的结构体基指针。
+这里使用了内建函数 [`@fieldParentPtr`](https://ziglang.org/documentation/master/#fieldParentPtr)，它会根据给定的字段名和字段指针，并结合目标类型（这里是 `*Point`），计算并返回对应的父结构体指针。
+
+:::warning 注意
+
+传入的字段指针必须确实指向目标结构体实例中的对应字段，否则会导致未定义行为。
+
+:::
 
 ## 元组
 
