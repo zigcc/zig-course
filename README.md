@@ -114,6 +114,7 @@ pnpm run check        # 检查代码格式
 pnpm run pdf          # 导出 PDF 版本（jsPDF 离线生成 -> books/zig_course.pdf）
 pnpm run pdf:sample   # 仅渲染几篇代表页快速验证 -> books/zig_course_sample.pdf
 pnpm run epub         # 导出 EPUB3 电子书 -> books/zig-course.epub
+pnpm run contributors # 从 GitHub 更新贡献者名单 -> course/appendix/contributors.md
 ```
 
 ## 🤝 参与贡献
@@ -234,7 +235,11 @@ pnpm run epub         # 导出 EPUB3 电子书 -> books/zig-course.epub
 
 ## 🙏 致谢
 
-感谢所有为本项目做出贡献的开发者和 Zig 中文社区的支持！
+感谢所有为本项目做出贡献的开发者和 Zig 中文社区的支持！完整名单见[贡献者](https://course.ziglang.cc/appendix/contributors)页面。
+
+<a href="https://github.com/zigcc/zig-course/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=zigcc/zig-course" alt="zig-course 贡献者" />
+</a>
 
 ## 📞 联系我们
 

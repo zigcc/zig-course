@@ -275,6 +275,10 @@ export default [
     text: "附录",
     items: [
       {
+        text: "贡献者",
+        link: "/appendix/contributors",
+      },
+      {
         text: "贡献者公约",
         link: "/appendix/contributor-covenant",
       },
@@ -287,5 +291,9 @@ export default [
         link: "/appendix/well-known-lib",
       },
     ],
+  },
+  {
+    text: "后记",
+    link: "/epilogue",
   },
 ] as DefaultTheme.Sidebar;

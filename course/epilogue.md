@@ -27,6 +27,6 @@ outline: deep
 
 ## 致谢
 
-感谢所有为本教程做出贡献的开发者，感谢 Zig 核心团队和社区成员们对这门语言的持续投入和改进。
+感谢所有为本教程做出贡献的[开发者](/appendix/contributors)，感谢 Zig 核心团队和社区成员们对这门语言的持续投入和改进。
 
 如果本教程对你有帮助，欢迎在 [GitHub](https://github.com/zigcc/zig-course) 上给我们一个 Star，也欢迎参与贡献，帮助更多人学习 Zig！
