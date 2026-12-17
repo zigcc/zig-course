@@ -52,7 +52,7 @@ for 循环是另一种循环处理方式，主要用于迭代数组和切片。
 
 <<<@/code/release/loop.zig#for_as_expression
 
-### 标记
+### 标签
 
 `continue` 的效果类似于 `goto`，不推荐过度使用，因为它和 `goto` 一样难以控制。在以下示例中，`outer` 是一个标签。
 
@@ -135,7 +135,7 @@ Zig 还允许我们将 `while` 循环作为表达式使用，此时需要搭配 
 
 <<<@/code/release/loop.zig#while_as_expression
 
-### 标记
+### 标签
 
 `continue` 的效果类似于 `goto`，不推荐过度使用，因为它和 `goto` 一样难以控制。在以下示例中，`outer` 是一个标签。
 
