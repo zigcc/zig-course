@@ -28,3 +28,5 @@ showVersion: false
 本文档所使用的包管理器为 [pnpm](https://pnpm.io/)，在提交时请勿将其他包管理工具的额外配置文件（如 `package-lock.json`、`yarn.lock`）添加到仓库中。
 
 :::
+
+感谢每一位参与者，完整名单见[贡献者](/appendix/contributors)页面。

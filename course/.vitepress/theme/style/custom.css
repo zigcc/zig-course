@@ -666,3 +666,33 @@ pre {
     transform: none;
   }
 }
+
+/* 贡献者名单 */
+.vp-doc .contributors ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.vp-doc .contributors li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.vp-doc .contributors li::before {
+  content: none;
+}
+
+.vp-doc .contributors img {
+  flex: none;
+  width: 32px;
+  height: 32px;
+  margin: 0;
+  border-radius: 50%;
+}
