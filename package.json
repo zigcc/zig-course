@@ -25,7 +25,7 @@
     "less": "^4.9.1",
     "markdown-it": "^15.0.3",
     "marked": "^18.4.1",
-    "prettier": "^3.10.2",
+    "prettier": "^3.10.3",
     "sharp": "^0.35.6",
     "shiki": "4.6.1",
     "subset-font": "^2.10.0",
