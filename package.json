@@ -27,7 +27,7 @@
     "marked": "^18.4.1",
     "prettier": "^3.10.3",
     "sharp": "^0.35.6",
-    "shiki": "4.6.1",
+    "shiki": "4.8.2",
     "subset-font": "^2.10.0",
     "typescript": "^7.0.2",
     "vitepress": "^1.6.4"
