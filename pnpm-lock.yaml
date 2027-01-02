@@ -16,8 +16,8 @@ importers:
         version: 3.1.1(vue@3.5.47(typescript@7.0.2))
     devDependencies:
       '@fontsource-variable/jetbrains-mono':
-        specifier: ^5.3.1
-        version: 5.3.1
+        specifier: ^6.0.2
+        version: 6.0.2
       '@resvg/resvg-js':
         specifier: ^2.6.2
         version: 2.6.2
@@ -339,8 +339,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@fontsource-variable/jetbrains-mono@5.3.1':
-    resolution: {integrity: sha512-vMT6GZLekHGSS+WxmiIcIiA7rStudDPKVMNezDVonS/8cVB12vyF0bhGAHWWBJuTq4c8VYf36/N+eMLhlPsQBg==}
+  '@fontsource-variable/jetbrains-mono@6.0.2':
+    resolution: {integrity: sha512-ZtMKYw/1Ls+hGmccjoLraPvM+sYCSMZx5A57ULC6aQJ+ppp1QWZGbas/7rz6a9FOJb6f/FvQBf3rKf/N90eWxw==}
 
   '@giscus/vue@3.1.1':
     resolution: {integrity: sha512-xgsc93MibRQ0d1glBxN1BrEREHTIf3BPYs/3R+UZHNqawFFoWBV6iJ7uVCXMqoEKZdE2c78B3aKt5gfGqo8I5A==}
@@ -1891,7 +1891,7 @@ snapshots:
   '@esbuild/win32-x64@0.25.12':
     optional: true
 
-  '@fontsource-variable/jetbrains-mono@5.3.1': {}
+  '@fontsource-variable/jetbrains-mono@6.0.2': {}
 
   '@giscus/vue@3.1.1(vue@3.5.47(typescript@7.0.2))':
     dependencies:
